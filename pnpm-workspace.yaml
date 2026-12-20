@@ -16,9 +16,9 @@ blockExoticSubdeps: true
 catalogMode: strict
 
 catalog:
-    '@changesets/cli': ^3.1.0
-    oxfmt: ^0.81.0
-    oxlint: ^1.96.0
-    tsdown: ^0.23.8
-    typescript: 7.0.2
+    '@changesets/cli': ^3.2.0
+    oxfmt: ^0.83.0
+    oxlint: ^1.98.0
+    tsdown: ^0.23.11
+    typescript: 7.1.2
     vitest: ^5.1.2
